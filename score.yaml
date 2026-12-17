@@ -1,0 +1,10 @@
+apiVersion: score.dev/v1b1
+metadata:
+  name: hello
+containers:
+  web:
+    image: nginx@sha256:25a0ee122bb000ec1286aa01f6dd34c8e01fb1a2c730e723398c513093cdc2c8
+service:
+  ports:
+    http:
+      port: 80
